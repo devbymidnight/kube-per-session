@@ -93,7 +93,7 @@ No Kubernetes context selected
 Select a context:
 
 ```bash
-kuse QAT1-MobileApp-LumenAPI-EKS-1
+kuse EKS-CLUSTER-1
 ```
 
 Check it:
@@ -126,13 +126,13 @@ koff
 Terminal 1:
 
 ```bash
-kuse QAT1-MobileApp-LumenAPI-EKS-1
+kuse EKS-CLUSTER-1
 ```
 
 Terminal 2:
 
 ```bash
-kuse QAT2-MobileApp-LumenAPI-EKS-1
+kuse EKS-CLUSTER-1
 ```
 
 Both terminals can now use `kubectl` independently.
